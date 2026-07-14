@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: "Malaria Severity Prediction Using Supervised Machine Learning Models (Ghana Context)"
+message: "If you use or reference this work, please cite it as below."
+type: software
+authors:
+  - family-names: Kyeremeh
+    given-names: Cosmos
+    affiliation: "University of Mines and Technology (UMaT), Tarkwa, Ghana"
+date-released: 2026-07-13
+license: MIT
